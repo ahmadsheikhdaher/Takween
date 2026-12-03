@@ -1,0 +1,66 @@
+:root {
+  /* Takween V2 Brand Identity Colors */
+  --color-deep-blue: #004e90;
+  --color-aqua: #5dd8d8;
+  --color-titanium: #b8c5d0;
+  --color-orange: #ff8a3d;
+  --color-off-white: #f4f6f8;
+  --color-dark-slate: #0f172a;
+
+  /* Typography */
+  --font-ar: 'Tajawal', system-ui, -apple-system, sans-serif;
+  --font-en: 'Poppins', system-ui, -apple-system, sans-serif;
+
+  /* Spacing & Layout */
+  --container-max: 1120px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  /* Semantic Theme Tokens (Dark Default) */
+  --bg-page: var(--color-dark-slate);
+  --bg-header: rgba(15, 23, 42, 0.84);
+  --bg-card: #162238;
+  --bg-card-hover: #1e293b;
+  --bg-glow-1: rgba(0, 78, 144, 0.28);
+  --bg-glow-2: rgba(93, 216, 216, 0.1);
+  --text-primary: var(--color-off-white);
+  --text-secondary: var(--color-titanium);
+  --accent-primary: var(--color-aqua);
+  --accent-cta: var(--color-orange);
+  --accent-cta-hover: #ff9c5c;
+  --accent-cta-text: var(--color-dark-slate);
+  --border-subtle: rgba(184, 197, 208, 0.16);
+  --border-hover: rgba(93, 216, 216, 0.55);
+  --badge-direct-bg: rgba(255, 138, 61, 0.16);
+  --badge-direct-text: var(--color-orange);
+  --badge-channel-bg: rgba(93, 216, 216, 0.14);
+  --badge-channel-text: var(--color-aqua);
+  --badge-social-bg: rgba(184, 197, 208, 0.14);
+  --badge-social-text: var(--color-titanium);
+  --icon-bg: rgba(93, 216, 216, 0.12);
+}
+
+html[data-theme='light'] {
+  --bg-page: var(--color-off-white);
+  --bg-header: rgba(244, 246, 248, 0.88);
+  --bg-card: #ffffff;
+  --bg-card-hover: #eef3f8;
+  --bg-glow-1: rgba(0, 78, 144, 0.08);
+  --bg-glow-2: rgba(93, 216, 216, 0.12);
+  --text-primary: var(--color-dark-slate);
+  --text-secondary: #334155;
+  --accent-primary: var(--color-deep-blue);
+  --accent-cta: var(--color-deep-blue);
+  --accent-cta-hover: #003b6e;
+  --accent-cta-text: #ffffff;
+  --border-subtle: rgba(15, 23, 42, 0.12);
+  --border-hover: rgba(0, 78, 144, 0.45);
+  --badge-direct-bg: rgba(255, 138, 61, 0.2);
+  --badge-direct-text: #9a3412;
+  --badge-channel-bg: rgba(0, 78, 144, 0.1);
+  --badge-channel-text: var(--color-deep-blue);
+  --badge-social-bg: rgba(15, 23, 42, 0.08);
+  --badge-social-text: #334155;
+  --icon-bg: rgba(0, 78, 144, 0.08);
+}
