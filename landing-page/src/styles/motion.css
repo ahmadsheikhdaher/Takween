@@ -1,0 +1,99 @@
+/* Scroll-Driven Hero Highlight & Subtle Scene Motion (Fully Visible at Load) */
+
+.hero-word {
+  display: inline-block;
+  margin-inline-end: 0.28em;
+}
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    #about {
+      view-timeline: --hero-tl block;
+    }
+
+    /* Headline words are 100% readable at load; subtle accent highlight sweeps on scroll */
+    .hero-word {
+      animation: word-highlight linear both;
+      animation-timeline: --hero-tl;
+      animation-range:
+        exit calc(var(--word-step, 0) * 3%)
+        exit calc(var(--word-step, 0) * 3% + 14%);
+    }
+
+    /* Blueprint subtle dash shift */
+    .bp-circle {
+      animation: bp-dash linear both;
+      animation-timeline: --hero-tl;
+      animation-range: exit 0% exit 45%;
+    }
+
+    /* 3D Part layers settle slightly */
+    .scene-part-mid {
+      animation: layer-settle-mid linear both;
+      animation-timeline: --hero-tl;
+      animation-range: exit 0% exit 40%;
+    }
+
+    .scene-part-top {
+      animation: layer-settle-top linear both;
+      animation-timeline: --hero-tl;
+      animation-range: exit 0% exit 45%;
+    }
+
+    /* Digital UI elements align subtly */
+    .scene-ui-line1,
+    .scene-ui-cta {
+      animation: ui-align linear both;
+      animation-timeline: --hero-tl;
+      animation-range: exit 0% exit 50%;
+    }
+  }
+}
+
+@keyframes word-highlight {
+  0% {
+    color: var(--text-primary);
+  }
+  50% {
+    color: var(--accent-primary);
+  }
+  100% {
+    color: var(--text-primary);
+  }
+}
+
+@keyframes bp-dash {
+  from {
+    stroke-dashoffset: 0;
+  }
+  to {
+    stroke-dashoffset: -18;
+  }
+}
+
+@keyframes layer-settle-mid {
+  from {
+    transform: translateY(-4px);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes layer-settle-top {
+  from {
+    transform: translateY(-8px);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes ui-align {
+  from {
+    transform: translateX(4px);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
